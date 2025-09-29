@@ -15,9 +15,8 @@
     <section class="card">
       <label for="inputText" class="label">Escribe tu texto</label>
       <div class="input-row">
-        <input id="inputText" class="input" type="text" placeholder="Escribe tu texto aquí..." aria-label="Texto a invertir" />
-        <button id="btnReverse" class="btn btn--primary" aria-label="Invertir texto">
-          <!-- Arrow icon (inline SVG) -->
+        <input id="inputText" class="input" type="text" placeholder="Escribe tu texto aquí..." aria-label="Texto a invertir" />        
+        <button id="btnReverse" class="btn btn--primary hidden" aria-label="Invertir texto">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
             <path d="M21 12H7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
             <path d="M14 5l-7 7 7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
@@ -29,7 +28,6 @@
       <div class="result-row">
         <output id="result" class="result" aria-live="polite"> — Aquí aparecerá el resultado — </output>
         <button id="btnCopy" class="btn btn--secondary" aria-label="Copiar resultado" disabled>
-          <!-- Copy icon (inline SVG) -->
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
             <rect x="9" y="9" width="11" height="11" rx="2" stroke="currentColor" stroke-width="2"></rect>
             <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
@@ -38,7 +36,7 @@
         </button>
       </div>
 
-      <p class="help">Haz clic en Invertir para invertir el texto. Luego usa Copiar.</p>
+      <p class="help">El texto se invierte automáticamente. El botón Invertir aparece solo si escribes más de 3 caracteres.</p>
     </section>
 
     <footer class="footer">

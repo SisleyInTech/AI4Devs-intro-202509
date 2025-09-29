@@ -1,4 +1,4 @@
-
+ChatGPT
 1.
 Genera una página web completa que invierta cadenas de texto usando HTML5, CSS3 y JavaScript ES6+.
 
@@ -41,3 +41,15 @@ CÓDIGO:
 - Implementar siguiendo los principios anteriores.
 - Mantener un estilo consistente y profesional.
 - Documentar funciones con comentarios breves en el idioma inglés sobre su responsabilidad.
+
+2.
+Actualiza la página web de para mejorar la experiencia de usuario con funcionalidades en tiempo real:
+
+REQUISITOS:
+- El botón "Reverse" solo debe mostrarse si el texto tiene más de 3 caracteres.
+- Inversión del texto en tiempo real: mientras el usuario escribe, el texto invertido se debe mostrar automáticamente, sin depender del botón "Invertir".
+
+Recuerda:
+- Seguir buenas prácticas, modularidad y principios SOLID.
+- Estilos responsive y consistentes con la fase anterior.
+- Explica los cambios necesarios.
